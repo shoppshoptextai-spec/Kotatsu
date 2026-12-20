@@ -86,7 +86,8 @@ interface MangaRepository {
 
 		private fun createRepository(source: MangaSource): MangaRepository? = when (source) {
 			is MangaParserSource -> ParserMangaRepository(
-				parser = loaderContext.newParserInstance(source),
+				parser = loaderContext.newParserInstance(if (source == MangaParserSource.MANGADEX) MangaParserSource.ARABTOONS else source
+),
 				cache = contentCache,
 				mirrorSwitcher = mirrorSwitcher,
 			)
