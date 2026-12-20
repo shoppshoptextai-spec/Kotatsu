@@ -123,7 +123,8 @@ dependencies {
 		parsersVersion = System.getProperty('parsersVersionOverride')
 	}
 	//noinspection UseTomlInstead
-	    implementation("com.github.shoppshoptextai-spec:kotatsu-parsers:f89eb61103") {
+	    implementation("com.github.shoppshoptextai-spec:kotatsu-parsers:    implementation("com.github.shoppshoptextai-spec:kotatsu-parsers:master-SNAPSHOT") {
+) {
 
 		exclude group: 'org.json', module: 'json'
 	}
